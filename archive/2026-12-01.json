@@ -1,0 +1,71 @@
+{
+"date": "2026-12-01",
+"count": 4,
+"focus": "",
+"stocks": [
+{
+"code": "2412",
+"name": "中華電",
+"market": "TWSE",
+"close": 162.5,
+"change_pct": -1.5151515151515151,
+"trade_value": 5122496364.0,
+"market_cap": 1260585063562.5,
+"status": "NEAR_HIGH",
+"dist": -0.032163742690058506,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+},
+{
+"code": "2603",
+"name": "長榮",
+"market": "TWSE",
+"close": 254.0,
+"change_pct": -0.19646365422396855,
+"trade_value": 8532098250.0,
+"market_cap": 549920920984.0,
+"status": "NEAR_HIGH",
+"dist": -0.09289617486338797,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+},
+{
+"code": "2882",
+"name": "國泰金",
+"market": "TWSE",
+"close": 104.0,
+"change_pct": -0.4784688995215311,
+"trade_value": 7623691888.0,
+"market_cap": 1525597853312.0,
+"status": "PULLBACK",
+"dist": -0.13559322033898302,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+},
+{
+"code": "2891",
+"name": "中信金",
+"market": "TWSE",
+"close": 67.7,
+"change_pct": -1.5988372093023258,
+"trade_value": 5013397102.0,
+"market_cap": 1332060650966.2,
+"status": "PULLBACK",
+"dist": -0.14516125520770085,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+}
+],
+"news": {
+"takeaway": "",
+"items": []
+}
+}
