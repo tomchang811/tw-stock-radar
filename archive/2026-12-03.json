@@ -28,8 +28,8 @@
 "market_cap": 30487898714.0,
 "status": "NEW_HIGH",
 "dist": 0.0,
-"limit_up": true,
-"limit_up_count": 3,
+"limit_up": false,
+"limit_up_count": 0,
 "group": "",
 "theme": ""
 },
