@@ -1,0 +1,26 @@
+{
+"date": "2026-12-09",
+"count": 1,
+"focus": "",
+"stocks": [
+{
+"code": "2330",
+"name": "台積電",
+"market": "TWSE",
+"close": 2120.0,
+"change_pct": -0.4694835680751174,
+"trade_value": 55528804635.0,
+"market_cap": 54976613736400.0,
+"status": "PULLBACK",
+"dist": -0.10810810810810811,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+}
+],
+"news": {
+"takeaway": "",
+"items": []
+}
+}
