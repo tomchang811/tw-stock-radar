@@ -1,0 +1,71 @@
+{
+"date": "2026-12-10",
+"count": 4,
+"focus": "",
+"stocks": [
+{
+"code": "2330",
+"name": "台積電",
+"market": "TWSE",
+"close": 2110.0,
+"change_pct": 0.0,
+"trade_value": 53680354625.0,
+"market_cap": 54717290086700.0,
+"status": "PULLBACK",
+"dist": -0.10810810810810811,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+},
+{
+"code": "2355",
+"name": "敬鵬",
+"market": "TWSE",
+"close": 66.3,
+"change_pct": 1.2213740458015268,
+"trade_value": 7204091238.0,
+"market_cap": 26353946346.0,
+"status": "NEW_HIGH",
+"dist": 0.0,
+"limit_up": false,
+"limit_up_count": 0,
+"group": "",
+"theme": ""
+},
+{
+"code": "3044",
+"name": "健鼎",
+"market": "TWSE",
+"close": 518.0,
+"change_pct": -2.9962546816479403,
+"trade_value": 7033621751.0,
+"market_cap": 272263855164.0,
+"status": "PULLBACK",
+"dist": -0.11589403973509937,
+"limit_up": true,
+"limit_up_count": 1,
+"group": "",
+"theme": ""
+},
+{
+"code": "7765",
+"name": "中華資安",
+"market": "TWSE",
+"close": 431.5,
+"change_pct": 9.936305732484078,
+"trade_value": 5573489175.0,
+"market_cap": 17553851500.0,
+"status": "PULLBACK",
+"dist": -0.13107344632768358,
+"limit_up": true,
+"limit_up_count": 2,
+"group": "",
+"theme": ""
+}
+],
+"news": {
+"takeaway": "",
+"items": []
+}
+}
